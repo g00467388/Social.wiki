@@ -5,7 +5,9 @@ The main page of the social media application is the following
 
 # Register account and log in 
 The user can register an account by pressing the account button located on every page of the app in the header bar
+
 <img width="381" height="831" alt="image" src="https://github.com/user-attachments/assets/2f13b77b-3774-42be-85b4-f5f91afdd611" />
+
 
 Upon navigating the to authentication page, the default behaviour will be to register, upon registering the user can press the "log in" button to change the behaviour of the page to login rather than register 
 
