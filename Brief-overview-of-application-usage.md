@@ -13,7 +13,10 @@ Upon navigating the to authentication page, the default behaviour will be to reg
 
 ## Creating a post 
 To create a post the user can press the "Create Post" button on the main page, this will redirect the user to <app>/create-post see below 
+
+
 <img width="381" height="831" alt="image" src="https://github.com/user-attachments/assets/06f805f0-aaee-4204-a2c4-2d2f15dab672" />
+
 
 When creating a post the user must have an authentication cookie stored on their web browser otherwise post creation will fail. Obtaining an authentication cookie can be achieved by registering an account and logging in.  
 
